@@ -1,4 +1,4 @@
-import { pricingClarity } from "@/lib/data/pricing";
+import { pricingClarity, christmasOffer } from "@/lib/data/pricing";
 import { FadeIn } from "@/components/shared/fade-in";
 import { SectionHeader } from "@/components/shared/section";
 
@@ -67,7 +67,14 @@ export function PricingClarity() {
                   className="flex items-center justify-between gap-4 py-3 text-sm first:pt-0 last:pb-0"
                 >
                   <span className="text-foreground/90">{addon.name}</span>
-                  <span className="shrink-0 font-medium text-foreground">
+                  <span className="shrink-0 text-right font-medium text-foreground">
+                    {"originalPrice" in addon &&
+                      christmasOffer.active &&
+                      addon.originalPrice && (
+                        <span className="mr-2 font-mono text-xs font-normal text-foreground/50 line-through">
+                          {addon.originalPrice}
+                        </span>
+                      )}
                     {addon.price}
                   </span>
                 </li>

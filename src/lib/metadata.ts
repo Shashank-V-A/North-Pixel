@@ -19,7 +19,7 @@ export function createMetadata({
     : `${siteConfig.name} — ${siteConfig.tagline}`;
   const shareDescription =
     description ??
-    "Premium websites for businesses across India. Design, development & maintenance — packages from ₹9,999.";
+    "Premium websites for businesses across India. Christmas offer — packages from ₹4,999 (50% off).";
   const url = `${siteConfig.url}${path}`;
 
   return {

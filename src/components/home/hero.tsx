@@ -44,7 +44,7 @@ export function Hero() {
                 href="/pricing"
                 className="group hidden items-center gap-1 text-sm font-medium text-foreground transition-colors hover:text-brand sm:flex"
               >
-                Packages from ₹9,999
+                Christmas offer · from ₹4,999
                 <ArrowUpRight className="size-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </Link>
             </div>

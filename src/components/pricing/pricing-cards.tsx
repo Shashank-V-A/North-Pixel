@@ -1,5 +1,9 @@
 import Link from "next/link";
-import { websitePackages, maintenancePlans } from "@/lib/data/pricing";
+import {
+  websitePackages,
+  maintenancePlans,
+  christmasOffer,
+} from "@/lib/data/pricing";
 import { PricingClarity } from "@/components/pricing/pricing-clarity";
 import { FadeIn } from "@/components/shared/fade-in";
 import { SectionHeader } from "@/components/shared/section";
@@ -9,6 +13,29 @@ import { cn } from "@/lib/utils";
 export function PricingCards() {
   return (
     <>
+      {christmasOffer.active && (
+        <FadeIn>
+          <div className="mb-10 rounded-2xl border border-foreground/20 bg-foreground px-6 py-5 text-background md:px-8">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <p className="font-mono text-[0.6875rem] uppercase tracking-wider text-background/60">
+                  {christmasOffer.label} · {christmasOffer.endsLabel}
+                </p>
+                <p className="mt-1 font-heading text-lg font-semibold md:text-xl">
+                  {christmasOffer.headline}
+                </p>
+                <p className="mt-1 max-w-2xl text-sm leading-relaxed text-background/70">
+                  {christmasOffer.description}
+                </p>
+              </div>
+              <span className="inline-flex w-fit shrink-0 rounded-full bg-background px-4 py-2 font-heading text-sm font-semibold text-foreground">
+                {christmasOffer.badge}
+              </span>
+            </div>
+          </div>
+        </FadeIn>
+      )}
+
       <div className="grid items-stretch gap-6 lg:grid-cols-3 lg:gap-5">
         {websitePackages.map((tier, i) => (
           <FadeIn key={tier.name} delay={i * 0.06}>
@@ -43,14 +70,26 @@ export function PricingCards() {
                   {String(i + 1).padStart(2, "0")}
                 </span>
               </div>
-              <p
-                className={cn(
-                  "mt-5 font-heading text-[2rem] font-semibold tracking-[-0.03em] md:text-[2.25rem]",
-                  tier.popular ? "text-background" : "text-foreground"
+              <div className="mt-5">
+                {christmasOffer.active && tier.originalPrice && (
+                  <p
+                    className={cn(
+                      "font-mono text-sm line-through",
+                      tier.popular ? "text-background/45" : "text-foreground/50"
+                    )}
+                  >
+                    {tier.originalPrice}
+                  </p>
                 )}
-              >
-                {tier.price}
-              </p>
+                <p
+                  className={cn(
+                    "font-heading text-[2rem] font-semibold tracking-[-0.03em] md:text-[2.25rem]",
+                    tier.popular ? "text-background" : "text-foreground"
+                  )}
+                >
+                  {tier.price}
+                </p>
+              </div>
               <p
                 className={cn(
                   "mt-3 text-sm leading-relaxed",
@@ -140,9 +179,16 @@ export function PricingCards() {
                 <h3 className="mt-3 font-heading text-base font-semibold text-foreground">
                   {plan.name}
                 </h3>
-                <p className="mt-2 font-heading text-xl font-semibold tracking-[-0.02em] text-foreground">
-                  {plan.price}
-                </p>
+                <div className="mt-2">
+                  {christmasOffer.active && plan.originalPrice && (
+                    <p className="font-mono text-xs text-foreground/50 line-through">
+                      {plan.originalPrice}
+                    </p>
+                  )}
+                  <p className="font-heading text-xl font-semibold tracking-[-0.02em] text-foreground">
+                    {plan.price}
+                  </p>
+                </div>
                 <p className="mt-3 text-sm leading-relaxed text-foreground/85">
                   {plan.description}
                 </p>

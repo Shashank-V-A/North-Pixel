@@ -114,8 +114,8 @@ export default function OpenGraphImage() {
               maxWidth: 820,
             }}
           >
-            Web design & development for businesses across India · Packages from
-            ₹9,999
+            Web design & development for businesses across India · Christmas
+            offer from ₹4,999
           </div>
         </div>
 

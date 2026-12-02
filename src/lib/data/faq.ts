@@ -7,7 +7,7 @@ export const faqItems = [
   {
     question: "Do I need to provide content and images?",
     answer:
-      "Yes. You provide your business text, photos, logo, and any brand colours. This keeps costs down and ensures your site sounds like you. If you need help with writing or photos, I offer add-ons starting from ₹1,500 per page.",
+      "Yes. You provide your business text, photos, logo, and any brand colours. This keeps costs down and ensures your site sounds like you. If you need help with writing or photos, I offer add-ons starting from ₹750 per page (Christmas offer).",
   },
   {
     question: "Is hosting and domain included in the price?",
@@ -27,7 +27,7 @@ export const faqItems = [
   {
     question: "Do you offer website maintenance?",
     answer:
-      "Yes. Three plans from ₹999/month cover security updates, backups, content edits, and support. Plans are month-to-month with no long-term contract. Professional and Premium website clients get their first maintenance month free.",
+      "Yes. Three plans from ₹499/month (Christmas offer — was ₹999) cover security updates, backups, content edits, and support. Plans are month-to-month with no long-term contract. Professional and Premium website clients get their first maintenance month free.",
   },
   {
     question: "How do payments work?",

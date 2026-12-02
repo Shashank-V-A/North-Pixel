@@ -1,6 +1,7 @@
 export type PricingTier = {
   name: string;
   price: string;
+  originalPrice?: string;
   description: string;
   idealFor: string;
   timeline: string;
@@ -9,10 +10,22 @@ export type PricingTier = {
   cta: string;
 };
 
+/** Limited Christmas season promo — set active to false to restore full prices. */
+export const christmasOffer = {
+  active: true,
+  label: "Christmas Offer",
+  badge: "50% off",
+  headline: "Christmas season — all packages at half price",
+  description:
+    "Limited festive offer while I build my first client roster. Same quality, half the price — book before 31 Dec 2026.",
+  endsLabel: "Ends 31 Dec 2026",
+} as const;
+
 export const websitePackages: PricingTier[] = [
   {
     name: "Starter",
-    price: "₹9,999",
+    price: "₹4,999",
+    originalPrice: "₹9,999",
     description: "A clean, professional online presence for businesses just getting started.",
     idealFor: "Cafés, freelancers, tutors, and small shops that need a simple, credible website.",
     timeline: "7 business days after content is received",
@@ -30,7 +43,8 @@ export const websitePackages: PricingTier[] = [
   },
   {
     name: "Professional",
-    price: "₹17,999",
+    price: "₹8,999",
+    originalPrice: "₹17,999",
     description: "A custom-built website designed to help local businesses win more enquiries.",
     idealFor: "Salons, clinics, retail stores, gyms, and growing businesses that need more pages and polish.",
     timeline: "14 business days after content is received",
@@ -49,7 +63,8 @@ export const websitePackages: PricingTier[] = [
   },
   {
     name: "Premium",
-    price: "From ₹35,000",
+    price: "From ₹17,500",
+    originalPrice: "From ₹35,000",
     description: "Fully bespoke websites for businesses that need advanced features and flexibility.",
     idealFor: "Established brands, portfolios, multi-service businesses, or anyone needing a unique build.",
     timeline: "3–4 weeks — custom quote after discovery call",
@@ -70,6 +85,7 @@ export const websitePackages: PricingTier[] = [
 export type MaintenanceTier = {
   name: string;
   price: string;
+  originalPrice?: string;
   description: string;
   idealFor: string;
   responseTime: string;
@@ -79,7 +95,8 @@ export type MaintenanceTier = {
 export const maintenancePlans: MaintenanceTier[] = [
   {
     name: "Basic",
-    price: "₹999/month",
+    price: "₹499/month",
+    originalPrice: "₹999/month",
     description: "Keep your site secure and online with essential upkeep.",
     idealFor: "Simple brochure sites that rarely need content changes.",
     responseTime: "Within 48 hours (business days)",
@@ -93,7 +110,8 @@ export const maintenancePlans: MaintenanceTier[] = [
   },
   {
     name: "Professional",
-    price: "₹1,999/month",
+    price: "₹999/month",
+    originalPrice: "₹1,999/month",
     description: "Regular care for businesses that update their site every few weeks.",
     idealFor: "Active businesses updating offers, photos, or service details regularly.",
     responseTime: "Within 24 hours (business days)",
@@ -108,7 +126,8 @@ export const maintenancePlans: MaintenanceTier[] = [
   },
   {
     name: "Premium",
-    price: "₹4,999/month",
+    price: "₹2,499/month",
+    originalPrice: "₹4,999/month",
     description: "Hands-off website management for businesses that want ongoing partnership.",
     idealFor: "Businesses that want a developer on call without hiring in-house.",
     responseTime: "Same-day for urgent issues",
@@ -140,10 +159,10 @@ export const pricingClarity = {
     "Paid plugins, stock images, or third-party tool subscriptions",
   ],
   addOns: [
-    { name: "Extra page", price: "From ₹2,500/page" },
-    { name: "Logo design", price: "From ₹3,500" },
-    { name: "Copywriting (per page)", price: "From ₹1,500" },
-    { name: "Google Business Profile setup", price: "₹2,500 one-time" },
+    { name: "Extra page", price: "From ₹1,250/page", originalPrice: "From ₹2,500/page" },
+    { name: "Logo design", price: "From ₹1,750", originalPrice: "From ₹3,500" },
+    { name: "Copywriting (per page)", price: "From ₹750", originalPrice: "From ₹1,500" },
+    { name: "Google Business Profile setup", price: "₹1,250 one-time", originalPrice: "₹2,500 one-time" },
     { name: "Rush delivery (under 5 days)", price: "+20% on package price" },
   ],
   payment: {
