@@ -21,13 +21,13 @@ export function Hero() {
               to ignore.
             </h1>
             <p className="mt-7 max-w-lg text-[1.0625rem] leading-[1.7] text-foreground/90">
-              I design and build fast, distinctive websites that help businesses
+              We design and build fast, distinctive websites that help businesses
               build trust, attract customers, and convert visitors into leads.
             </p>
             <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
               <Button asChild size="lg" className="h-12 px-7">
                 <Link href="/work">
-                  View my work
+                  View our work
                   <ArrowRight className="size-4" />
                 </Link>
               </Button>
@@ -44,7 +44,7 @@ export function Hero() {
                 href="/pricing"
                 className="group hidden items-center gap-1 text-sm font-medium text-foreground transition-colors hover:text-brand sm:flex"
               >
-                Christmas offer · from ₹4,999
+                Christmas offer · from ₹3,499
                 <ArrowUpRight className="size-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </Link>
             </div>

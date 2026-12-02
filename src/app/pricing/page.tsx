@@ -9,7 +9,7 @@ import { CTASection } from "@/components/shared/cta-section";
 export const metadata: Metadata = createMetadata({
   title: "Pricing",
   description:
-    "Christmas offer: website packages from ₹4,999 (50% off). Professional and premium options with optional maintenance plans.",
+    "Christmas offer till 25 Dec: landing pages from ₹3,499 and websites from ₹4,999 (50% off). Clear packages, delivery rules, and maintenance plans.",
   path: "/pricing",
 });
 
@@ -24,7 +24,7 @@ export default function PricingPage() {
             Simple, <span className="accent-word">transparent</span> pricing
           </>
         }
-        description="Christmas season — 50% off all packages. No hidden fees. Every package lists what's included, what's extra, and how long delivery takes."
+        description="Christmas offer till 25 Dec 2026 — 50% off all packages. Clear scope, page limits, and delivery rules. No hidden fees."
       />
 
       <Section tone="surface" className="border-t border-border">

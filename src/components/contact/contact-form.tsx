@@ -15,7 +15,7 @@ const contactSchema = z.object({
   email: z.string().email("Please enter a valid email"),
   phone: z.string().min(10, "Please enter a valid phone number"),
   business: z.string().min(2, "Please enter your business name"),
-  message: z.string().min(10, "Please tell me a bit more about your project"),
+  message: z.string().min(10, "Please tell us a bit more about your project"),
 });
 
 type ContactFormData = z.infer<typeof contactSchema>;
@@ -92,7 +92,7 @@ export function ContactForm() {
             Message sent
           </h3>
           <p className="mt-2 text-muted-foreground">
-            Thank you for reaching out. I&apos;ll get back to you within 24
+            Thank you for reaching out. We&apos;ll get back to you within 24
             hours.
           </p>
         </div>
@@ -177,7 +177,7 @@ export function ContactForm() {
 
         <div className="space-y-2">
           <Label htmlFor="message" className="text-ink-subtle">
-            Tell me about your project
+            Tell us about your project
           </Label>
           <Textarea
             id="message"

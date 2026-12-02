@@ -10,7 +10,7 @@ import { CTASection } from "@/components/shared/cta-section";
 export const metadata: Metadata = createMetadata({
   title: "Services",
   description:
-    "Business websites, landing pages, redesigns, maintenance, Google Business Profile setup, and SEO-ready development for local businesses.",
+    "Business websites, landing pages, redesigns, maintenance, Google Business Profile setup, and SEO foundations for local businesses.",
   path: "/services",
 });
 

@@ -115,7 +115,7 @@ export default function OpenGraphImage() {
             }}
           >
             Web design & development for businesses across India · Christmas
-            offer from ₹4,999
+            offer till 25 Dec from ₹3,499
           </div>
         </div>
 

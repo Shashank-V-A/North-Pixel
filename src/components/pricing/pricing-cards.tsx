@@ -36,14 +36,14 @@ export function PricingCards() {
         </FadeIn>
       )}
 
-      <div className="grid items-stretch gap-6 lg:grid-cols-3 lg:gap-5">
+      <div className="grid items-stretch gap-5 md:grid-cols-2 xl:grid-cols-4">
         {websitePackages.map((tier, i) => (
-          <FadeIn key={tier.name} delay={i * 0.06}>
+          <FadeIn key={tier.name} delay={i * 0.05}>
             <div
               className={cn(
-                "relative flex h-full flex-col rounded-2xl border p-6 transition-[border-color,box-shadow,transform] duration-300 md:p-8",
+                "relative flex h-full flex-col rounded-2xl border p-6 transition-[border-color,box-shadow] duration-300 md:p-7",
                 tier.popular
-                  ? "z-10 border-foreground bg-foreground text-background shadow-elevated lg:-my-4 lg:scale-[1.03] lg:p-10"
+                  ? "border-foreground bg-foreground text-background shadow-elevated"
                   : "border-border bg-background hover:border-foreground/20 hover:shadow-subtle"
               )}
             >

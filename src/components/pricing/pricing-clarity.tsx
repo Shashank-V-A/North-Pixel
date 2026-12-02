@@ -10,7 +10,7 @@ export function PricingClarity() {
           index="04"
           label="Good to know"
           title="What's included — and what isn't"
-          description="No surprises. Here's exactly what you're paying for and what costs extra."
+          description="Clear scope. No surprises. Here's exactly what you get, what costs extra, and how delivery works."
         />
       </FadeIn>
 
@@ -55,6 +55,25 @@ export function PricingClarity() {
       </div>
 
       <FadeIn delay={0.1}>
+        <div className="mt-8 rounded-2xl border border-border bg-background p-6 md:p-7">
+          <h3 className="font-heading text-base font-semibold text-foreground">
+            Delivery rules
+          </h3>
+          <ul className="mt-4 grid gap-2.5 md:grid-cols-2">
+            {pricingClarity.scopeRules.map((item) => (
+              <li
+                key={item}
+                className="flex gap-2.5 text-sm leading-relaxed text-foreground/90"
+              >
+                <span className="mt-2 size-1.5 shrink-0 rounded-full bg-brand" />
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </FadeIn>
+
+      <FadeIn delay={0.12}>
         <div className="mt-8 grid gap-8 lg:grid-cols-2">
           <div className="rounded-2xl border border-border bg-surface-muted p-6 md:p-7">
             <h3 className="font-heading text-base font-semibold text-foreground">
@@ -90,7 +109,9 @@ export function PricingClarity() {
               {pricingClarity.payment.summary}
             </p>
             <p className="mt-3 text-sm leading-relaxed text-foreground/90">
-              <span className="font-medium text-foreground">Payment methods: </span>
+              <span className="font-medium text-foreground">
+                Payment methods:{" "}
+              </span>
               {pricingClarity.payment.methods}
             </p>
             <p className="mt-4 text-sm leading-relaxed text-foreground/90">
