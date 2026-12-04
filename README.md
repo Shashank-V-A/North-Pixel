@@ -70,52 +70,5 @@ Packages start from accessible starter pricing through to fully bespoke builds. 
 ## This repository
 
 This repo is the **North Pixel marketing website**, the public face of the studio (home, services, work, pricing, and contact).
-
-### Tech stack
-
-Next.js (App Router), TypeScript, React, Tailwind CSS, shadcn/ui, Framer Motion, React Hook Form, Zod, and Web3Forms.
-
-### Getting started
-
-```bash
-npm install
-cp .env.example .env.local
-npm run dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000).
-
-| Variable | Required | Description |
-|----------|----------|-------------|
-| `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` | Yes (production) | Web3Forms key for the contact form |
-| `NEXT_PUBLIC_SITE_URL` | Recommended | Public URL for SEO, sitemap, and Open Graph |
-
-### Project structure
-
-```
-src/
-├── app/              # Pages and routes
-├── components/
-│   ├── contact/      # Contact form
-│   ├── home/         # Home page sections
-│   ├── layout/       # Header, footer, chat agent
-│   ├── pricing/      # Pricing components
-│   ├── shared/       # Reusable UI blocks
-│   └── ui/           # shadcn/ui primitives
-└── lib/
-    ├── data/         # Services, projects, pricing, FAQ
-    ├── metadata.ts   # SEO helpers
-    └── site-config.ts
-```
-
-### Customization
-
-**Branding and links:** `src/lib/site-config.ts`  
-**Services, projects, pricing, FAQ:** `src/lib/data/`  
-**Colors and typography:** `src/app/globals.css`
-
-### Deploy
-
-Connected to Vercel via GitHub (`Shashank-V-A/North-Pixel`). Push to `main` to deploy production. Set the env vars above in the Vercel project settings.
-
 Built in Bangalore. Serving businesses across India.
