@@ -9,7 +9,7 @@ export const processSteps = [
     step: "02",
     title: "Strategy",
     description:
-      "I map out the site structure, key pages, and content strategy to ensure every element serves a purpose.",
+      "We map out the site structure, key pages, and content strategy to ensure every element serves a purpose.",
   },
   {
     step: "03",
@@ -27,7 +27,7 @@ export const processSteps = [
     step: "05",
     title: "Launch",
     description:
-      "After thorough testing across devices, your site goes live. I handle deployment and final quality checks.",
+      "After thorough testing across devices, your site goes live. We handle deployment and final quality checks.",
   },
   {
     step: "06",

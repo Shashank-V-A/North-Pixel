@@ -14,7 +14,7 @@ export function ServicesPreview() {
             <SectionHeader
               index="01"
               label="Services"
-              title="What I help you with"
+              title="What we help you with"
               description="From your first website to ongoing maintenance — focused services for businesses that need to look credible and convert online."
               variant="dark"
               className="mb-0"

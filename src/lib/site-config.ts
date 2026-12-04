@@ -25,7 +25,7 @@ export const siteConfig = {
   name: "North Pixel",
   tagline: "Websites that drive growth",
   description:
-    "I design and build fast, modern websites that help local businesses build trust, attract customers, and convert visitors into leads.",
+    "We design and build fast, modern websites that help local businesses build trust, attract customers, and convert visitors into leads.",
   url: getSiteUrl(),
   locale: "en_IN",
   links: {

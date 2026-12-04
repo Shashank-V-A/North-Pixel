@@ -55,7 +55,7 @@ export default function ContactPage() {
                 <span className="accent-word">conversation</span>
               </h1>
               <p className="mt-6 max-w-md text-[1.0625rem] leading-relaxed text-background/60">
-                Tell me about your business and what you&apos;re looking for. I
+                Tell us about your business and what you&apos;re looking for. We
                 typically respond within 24 hours.
               </p>
             </div>
@@ -69,16 +69,12 @@ export default function ContactPage() {
                   <p className="text-xs text-background/50">WhatsApp</p>
                   <div className="mt-1 flex flex-col gap-0.5">
                     {siteConfig.contact.whatsapp.map((item) => (
-                      <Link
-                        key={item.href}
-                        href={item.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="group flex items-center justify-between text-sm font-medium text-background transition-colors hover:text-[#25D366]"
+                      <p
+                        key={item.display}
+                        className="text-sm font-medium text-background"
                       >
                         {item.display}
-                        <ArrowUpRight className="size-3.5 opacity-0 transition-all group-hover:opacity-100" />
-                      </Link>
+                      </p>
                     ))}
                   </div>
                 </div>
